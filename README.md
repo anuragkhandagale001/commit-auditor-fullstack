@@ -1,4 +1,4 @@
-cat << 'EOF' > README.md
+
 # Commit Auditor
 
 A full-stack web application that audits GitHub repositories and user profiles for commit anomalies—such as Author Date vs. Committer Date discrepancies, backdated commits, burst activity, and email mismatches.
