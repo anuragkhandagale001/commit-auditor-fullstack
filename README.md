@@ -22,6 +22,7 @@ commit-auditor-fullstack/
 ├── backend/             # FastAPI service & audit heuristics
 ├── frontend/            # React + TypeScript + Vite UI
 └── .gitignore
+```
 
 ## Detection Rules & Scoring
 
