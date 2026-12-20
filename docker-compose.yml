@@ -1,0 +1,17 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      - COMMIT_AUDITOR_GITHUB_TOKEN=${GITHUB_TOKEN}
+      - COMMIT_AUDITOR_CORS_ORIGINS=["http://localhost", "http://localhost:80"]
+    volumes:
+      - /tmp:/tmp
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
